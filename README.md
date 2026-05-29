@@ -4,7 +4,6 @@
 
 I am an undergraduate student in the School of Energy Engineering at Korea Institute of Energy Technology (KENTECH).
 
-I am interested in grid modernization, energy engineering, and programming-based problem solving.
 
 ## Academic Interests
 
